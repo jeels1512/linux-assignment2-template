@@ -1,0 +1,11 @@
+Part-A
+1.
+"." => Represent the current directory, we can use it to explicitly refer to a file. (Ex, ./name.sh)
+".."=> Represent the parent directory, we can combine the commands like Cd to go back in parent directory(Ex, cd..)
+"~" => Represent the current user home file directory, we can go back to user home directory, it does not matter where we are(Ex, cd~)
+
+2.
+/bin=> User commands binaries,commands from this library are available for all users.
+/etc=> Store System-wide configuration files, Ex, networks, userData.
+/var=> Store variable data files, this content change frequently during system operation. (Ex, /log, /tmp)
+/media=> It is used to mount external devices.
