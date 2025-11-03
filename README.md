@@ -1,3 +1,8 @@
+Assignment Number: 2
+Group Number: 4
+Group member names: Vansh Desai, Jeelskumar Patel, Hemil Patel
+
+
 # Linux Assignment 2 – Template:
 This repo is just a "template" to be used by my students for the `**Linux Lab - Assignment2**`.
 
